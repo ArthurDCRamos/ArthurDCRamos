@@ -1,120 +1,160 @@
- <div align="center">
-  <img src="https://raw.githubusercontent.com/ArthurDCRamos/Portifolio/main/public/images/FavLogo.svg" width="100" alt="Arthur Ramos — Logo" />
-
-  <h1>ARTHUR DAS CHAGAS RAMOS</h1>
-  <p><code>COMPUTER SCIENCE · SOFTWARE ENGINEERING · AUTOMATION</code></p>
-  <p>Construindo sistemas, explorando tecnologias e conectando engenharia e design.</p>
-
-  [PORTFOLIO](https://arthurdcramos.github.io/Portifolio/) · [LINKEDIN](https://www.linkedin.com/in/arthur-das-chagas-ramos-b28597203/) · [BEHANCE](https://www.behance.net/arthurdascha)
-</div>
+ <table>
+<tr>
+<td width="25%" valign="middle" align="center">
+<img src="https://raw.githubusercontent.com/ArthurDCRamos/Portifolio/main/public/images/FavLogo.svg" width="150" alt="AR Logo"/>
+<br/><br/>
+<code>AR / 001</code>
+</td>
+<td width="75%" valign="middle">
+<h1>ARTHUR DAS CHAGAS RAMOS</h1>
+<code>COMPUTER SCIENCE / SOFTWARE ENGINEERING / AUTOMATION</code>
+<br/><br/>
+Desenvolvimento de sistemas, inteligência artificial e automação. Unindo engenharia de software, lógica e design na construção de soluções.
+<br/><br/>
+<a href="https://arthurdcramos.github.io/Portifolio/">PORTFOLIO</a> &nbsp; / &nbsp;
+<a href="https://www.linkedin.com/in/arthur-das-chagas-ramos-b28597203/">LINKEDIN</a> &nbsp; / &nbsp;
+<a href="https://www.behance.net/arthurdascha">BEHANCE</a>
+</td>
+</tr>
+</table>
 
 ---
 
+### 01 / PROFILE
+
 <table>
-  <tr>
-    <td colspan="12"><strong>01 / PROFILE</strong></td>
-  </tr>
-  <tr>
-    <td colspan="8">
-      <h3>Sobre mim</h3>
-      Estudante de Ciência da Computação e formado em Design Gráfico. Tenho interesse em engenharia de software, desenvolvimento backend, automação e inteligência artificial aplicada.
-
-      Minha trajetória combina desenvolvimento de sistemas, construção de interfaces e pensamento visual. Gosto de entender como as coisas funcionam, estruturar soluções e transformar ideias em projetos funcionais.
-    </td>
-    <td colspan="4">
-      <strong>FOCUS AREAS</strong>
-      <ul>
-        <li>Backend Development</li>
-        <li>Artificial Intelligence</li>
-        <li>Automation</li>
-        <li>Software Architecture</li>
-        <li>System Integration</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="12"><strong>02 / SELECTED PROJECTS</strong></td>
-  </tr>
-  <tr>
-    <td colspan="6">
-      <h3>01 — L.I.A.</h3>
-      <strong>Local Artificial Intelligence</strong>
-
-      Projeto de IA local com interface web, autenticação e integração com modelos de linguagem por meio de uma API compatível com OpenAI.
-
-      <code>Python · Flask · Qwen · API · SQLite</code>
-
-      [ACCESS REPOSITORY](https://github.com/ArthurDCRamos/projeto-ia-local)
-    </td>
-    <td colspan="6">
-      <h3>02 — Coletor de Vagas</h3>
-      <strong>Opportunity Discovery System</strong>
-
-      Ferramenta em Python para coleta e organização de oportunidades profissionais a partir de fontes públicas e APIs.
-
-      <code>Python · APIs · Data Collection</code>
-
-      [ACCESS REPOSITORY](https://github.com/ArthurDCRamos/Coletor-de-Vagas)
-    </td>
-  </tr>
-  <tr>
-    <td colspan="12">
-      <h3>03 — Portfolio</h3>
-      <strong>Personal Digital Portfolio</strong>
-
-      Experimento de desenvolvimento web que combina identidade visual, interfaces e elementos 3D interativos.
-
-      <code>Next.js · React · TypeScript · Three.js · GSAP</code>
-
-      [ACCESS REPOSITORY](https://github.com/ArthurDCRamos/Portifolio) · [LIVE PROJECT](https://arthurdcramos.github.io/Portifolio/)
-    </td>
-  </tr>
-  <tr>
-    <td colspan="12"><strong>03 / TECHNOLOGY STACK</strong></td>
-  </tr>
-  <tr>
-    <td colspan="4">
-      <strong>LANGUAGES</strong>
-      <p>Java · Python · PHP · JavaScript · TypeScript</p>
-    </td>
-    <td colspan="4">
-      <strong>BACKEND & DATABASE</strong>
-      <p>Flask · APIs · MySQL · SQLite</p>
-    </td>
-    <td colspan="4">
-      <strong>FRONTEND & DESIGN</strong>
-      <p>React · Next.js · HTML · CSS · Adobe</p>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="12"><strong>04 / CURRENT DEVELOPMENT</strong></td>
-  </tr>
-  <tr>
-    <td colspan="12">
-      Atualmente, direciono meus estudos para:
-      - Engenharia de software e arquitetura backend.
-      - Inteligência artificial local e integração com LLMs.
-      - Automação de processos e sistemas.
-      - Integração entre aplicações, APIs e dados.
-
-      Também exploro C# e Rust em projetos e estudos.
-    </td>
-  </tr>
-  <tr>
-    <td colspan="12"><strong>05 / CONTACT</strong></td>
-  </tr>
-  <tr>
-    <td colspan="12">
-      <p>Interessado em tecnologia, desenvolvimento de software e projetos que envolvam automação e sistemas computacionais.</p>
-      <p align="center">
-        <a href="mailto:arthurdc.ramos@gmail.com">EMAIL</a> ·
-        <a href="https://www.linkedin.com/in/arthur-das-chagas-ramos-b28597203/">LINKEDIN</a> ·
-        <a href="https://github.com/ArthurDCRamos">GITHUB</a>
-      </p>
-    </td>
-  </tr>
+<tr>
+<td width="65%" valign="top">
+<strong>ABOUT ME</strong>
+<br/><br/>
+Estudante de Ciência da Computação e formado em Design Gráfico. Tenho interesse em engenharia de software, desenvolvimento backend, automação e inteligência artificial aplicada.
+<br/><br/>
+Minha trajetória combina desenvolvimento de sistemas, construção de interfaces e pensamento visual. Busco transformar problemas em soluções funcionais, explorando arquitetura, integração e tecnologia.
+</td>
+<td width="35%" valign="top">
+<strong>FOCUS AREAS</strong>
+<br/><br/>
+- Backend Development
+- Artificial Intelligence
+- Process Automation
+- Software Architecture
+- System Integration
+</td>
+</tr>
 </table>
 
-<div align="center">
-  <sub>AR / SYSTEM PROFILE — 2026</sub>
-</div>
+### 02 / SELECTED PROJECTS
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<strong>01 / L.I.A.</strong>
+<br/><br/>
+Local Artificial Intelligence
+<br/><br/>
+Projeto de IA local com interface web, autenticação e integração com modelos de linguagem por meio de uma API compatível com OpenAI.
+<br/><br/>
+<code>PYTHON</code> <code>FLASK</code> <code>QWEN</code>
+<br/><br/>
+<a href="https://github.com/ArthurDCRamos/projeto-ia-local">ACCESS REPOSITORY →</a>
+</td>
+<td width="50%" valign="top">
+<strong>02 / COLETOR DE VAGAS</strong>
+<br/><br/>
+Opportunity Discovery System
+<br/><br/>
+Ferramenta em Python para coleta e organização de oportunidades profissionais a partir de fontes públicas e APIs.
+<br/><br/>
+<code>PYTHON</code> <code>APIs</code> <code>DATA COLLECTION</code>
+<br/><br/>
+<a href="https://github.com/ArthurDCRamos/Coletor-de-Vagas">ACCESS REPOSITORY →</a>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+<strong>03 / PORTFOLIO</strong>
+<br/><br/>
+Personal Digital Portfolio
+<br/><br/>
+Experimento de desenvolvimento web que combina identidade visual, interfaces e elementos 3D interativos.
+<br/><br/>
+<code>NEXT.JS</code> <code>REACT</code> <code>TYPESCRIPT</code> <code>THREE.JS</code> <code>GSAP</code>
+<br/><br/>
+<a href="https://github.com/ArthurDCRamos/Portifolio">ACCESS REPOSITORY →</a> &nbsp; / &nbsp;
+<a href="https://arthurdcramos.github.io/Portifolio/">LIVE PROJECT →</a>
+</td>
+</tr>
+</table>
+
+### 03 / TECHNOLOGY STACK
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<strong>LANGUAGES</strong>
+<br/><br/>
+Java<br/>
+Python<br/>
+PHP<br/>
+JavaScript<br/>
+TypeScript
+</td>
+<td width="33%" valign="top">
+<strong>BACKEND & DATABASE</strong>
+<br/><br/>
+Flask<br/>
+REST APIs<br/>
+MySQL<br/>
+SQLite
+</td>
+<td width="34%" valign="top">
+<strong>FRONTEND & DESIGN</strong>
+<br/><br/>
+React<br/>
+Next.js<br/>
+HTML / CSS<br/>
+Adobe Suite
+</td>
+</tr>
+</table>
+
+### 04 / CURRENT DEVELOPMENT
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<strong>ENGINEERING</strong>
+<br/><br/>
+- Backend architecture
+- Software engineering
+- APIs and integrations
+- Database systems
+</td>
+<td width="50%" valign="top">
+<strong>EXPLORATION</strong>
+<br/><br/>
+- Local AI and LLMs
+- Intelligent automation
+- C# and .NET
+- Rust
+</td>
+</tr>
+</table>
+
+### 05 / CONTACT
+
+<table>
+<tr>
+<td width="100%" align="center">
+<strong>LET'S CONNECT</strong>
+<br/><br/>
+Interessado em tecnologia, desenvolvimento de software e projetos envolvendo automação e sistemas computacionais.
+<br/><br/>
+<a href="mailto:arthurdc.ramos@gmail.com">EMAIL</a> &nbsp; / &nbsp;
+<a href="https://www.linkedin.com/in/arthur-das-chagas-ramos-b28597203/">LINKEDIN</a> &nbsp; / &nbsp;
+<a href="https://github.com/ArthurDCRamos">GITHUB</a>
+<br/><br/>
+<code>AR / SYSTEM PROFILE — 2026</code>
+</td>
+</tr>
+</table>
